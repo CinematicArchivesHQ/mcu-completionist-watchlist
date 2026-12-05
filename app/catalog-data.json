@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "2026.12.04.1",
+  "catalogVersion": "2026.12.05.1",
   "steward": {
     "source": "TMDB",
-    "lastCheckedAt": "2026-12-04T19:12:15.942Z",
+    "lastCheckedAt": "2026-12-05T18:49:58.346Z",
     "automaticDiscovery": true,
     "healthCommitIntervalDays": 7
   },
@@ -77,8 +77,8 @@
       ],
       "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
-      "posterPath": "/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
-      "lastVerifiedAt": "2026-12-04T19:12:15.942Z"
+      "posterPath": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "lastVerifiedAt": "2026-12-05T18:49:58.346Z"
     },
     {
       "archiveId": "mcu-tmdb-movie-1003598",
@@ -261,6 +261,12 @@
   ],
   "changelog": [
     {
+      "at": "2026-12-05T18:49:58.346Z",
+      "type": "metadata",
+      "title": "Avengers: Doomsday",
+      "detail": "poster: /sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg → /jzPwsojjFStf5lR5Nm07w2hH56G.jpg"
+    },
+    {
       "at": "2026-12-04T19:12:15.942Z",
       "type": "metadata",
       "title": "Avengers: Doomsday",
@@ -433,12 +439,6 @@
       "type": "metadata",
       "title": "Avengers: Doomsday",
       "detail": "poster: /jzPwsojjFStf5lR5Nm07w2hH56G.jpg → /sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg"
-    },
-    {
-      "at": "2026-10-16T14:54:56.573Z",
-      "type": "metadata",
-      "title": "Avengers: Doomsday",
-      "detail": "poster: /sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg → /jzPwsojjFStf5lR5Nm07w2hH56G.jpg"
     }
   ]
 }
