@@ -3,7 +3,7 @@
   "catalogVersion": "2026.12.05.1",
   "steward": {
     "source": "TMDB",
-    "lastCheckedAt": "2026-12-05T18:49:58.346Z",
+    "lastCheckedAt": "2026-12-13T02:04:26.212Z",
     "automaticDiscovery": true,
     "healthCommitIntervalDays": 7
   },
