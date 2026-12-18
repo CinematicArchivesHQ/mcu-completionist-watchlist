@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "2026.12.16.1",
+  "catalogVersion": "2026.12.18.1",
   "steward": {
     "source": "TMDB",
-    "lastCheckedAt": "2026-12-16T04:47:48.021Z",
+    "lastCheckedAt": "2026-12-18T16:20:56.283Z",
     "automaticDiscovery": true,
     "healthCommitIntervalDays": 7
   },
@@ -55,7 +55,7 @@
       "title": "Avengers: Doomsday",
       "expectedYear": 2026,
       "releaseDate": "2026-12-18",
-      "status": "upcoming",
+      "status": "released",
       "type": "Movie",
       "phase": "Phase Six",
       "scope": "official",
@@ -78,7 +78,7 @@
       "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
       "posterPath": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-      "lastVerifiedAt": "2026-12-16T04:47:48.021Z"
+      "lastVerifiedAt": "2026-12-18T16:20:56.283Z"
     },
     {
       "archiveId": "mcu-tmdb-movie-1003598",
@@ -107,10 +107,10 @@
         "Florence Pugh",
         "David Harbour"
       ],
-      "description": "An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga.",
+      "description": "An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga. TBA.",
       "trailer": "",
       "posterPath": "/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
-      "lastVerifiedAt": "2026-08-02T03:02:35.522Z"
+      "lastVerifiedAt": "2026-12-18T16:20:56.283Z"
     },
     {
       "archiveId": "mcu-tmdb-movie-1386618",
@@ -260,6 +260,18 @@
     }
   ],
   "changelog": [
+    {
+      "at": "2026-12-18T16:20:56.283Z",
+      "type": "metadata",
+      "title": "Avengers: Secret Wars",
+      "detail": "synopsis: An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga. → An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga. TBA."
+    },
+    {
+      "at": "2026-12-18T16:20:56.283Z",
+      "type": "released",
+      "title": "Avengers: Doomsday",
+      "detail": "archive status: upcoming → released"
+    },
     {
       "at": "2026-12-16T04:47:48.021Z",
       "type": "metadata",
@@ -427,18 +439,6 @@
       "type": "metadata",
       "title": "Avengers: Doomsday",
       "detail": "poster: /zHTxblqPcqRpA93ex2Hj0RdpVBs.jpg → /bqAHPSEyRkM4BpkncGFCKjBXf9p.jpg"
-    },
-    {
-      "at": "2026-10-31T15:46:38.708Z",
-      "type": "metadata",
-      "title": "Ghost Rider",
-      "detail": "cast: Ryan Gosling → Ryan Gosling, Connor Storrie"
-    },
-    {
-      "at": "2026-10-31T15:46:38.708Z",
-      "type": "metadata",
-      "title": "Avengers: Doomsday",
-      "detail": "poster: /7UN7WiNgXnKNneFx7V4nDm92luk.jpg → /zHTxblqPcqRpA93ex2Hj0RdpVBs.jpg"
     }
   ]
 }
